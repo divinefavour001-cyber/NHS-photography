@@ -1,0 +1,472 @@
+
+
+*{
+    Margin:0;
+    Padding:0;
+    Box-sizing:border-box;
+}
+
+Html{
+    Scroll-behavior:smooth;
+}
+
+Body{
+    Font-family:’Poppins’,sans-serif;
+    Background:#f8f8f8;
+    Color:#323131;
+    Line-height:1.6;
+}
+
+
+Nav{
+    Position:fixed;
+    Top:0;
+    Left:0;
+    Width:100%;
+    Background:#111;
+    Display:flex;
+    Justify-content:space-between;
+    Align-items:center;
+    Padding:18px 70px;
+    z-index:1000;
+}
+
+.logo{
+    Color:#FFD700;
+    Font-size:28px;
+    Font-weight:700;
+}
+
+Nav ul{
+    Display:flex;
+    List-style:none;
+}
+
+Nav ul li{
+    Margin-left:35px;
+}
+
+Nav ul li a{
+    Text-decoration:none;
+    Color:white;
+    Font-weight:500;
+    Transition:.3s;
+}
+
+Nav ul li a:hover{
+    Color:#FFD700;
+}
+
+
+
+.hero{
+    Height:100vh;
+    Background:url(“images/hero.jpg”) center center/cover no-repeat;
+    Display:flex;
+    Justify-content:center;
+    Align-items:center;
+    Text-align:center;
+    Position:relative;
+}
+
+.overlay{
+    Position:absolute;
+    Inset:0;
+    Background:rgba(0, 0, 0, 0.6);
+
+    Display:flex;
+    Flex-direction:column;
+    Justify-content:center;
+    Align-items:center;
+    Padding:20px;
+}
+
+.overlay h1{
+    Color:white;
+    Font-size:60px;
+    Margin-bottom:20px;
+}
+
+.overlay p{
+    Color:white;
+    Font-size:22px;
+    Width:70%;
+    Margin-bottom:35px;
+}
+
+.buttons{
+    Display:flex;
+    Gap:20px;
+}
+
+.btn,
+.btn2{
+
+    Text-decoration:none;
+    Padding:14px 34px;
+    Border-radius:40px;
+    Font-weight:600;
+    Transition:.4s;
+
+}
+
+.btn{
+
+    Background:#FFD700;
+    Color:#111;
+
+}
+
+.btn:hover{
+
+    Transform:translateY(-5px);
+    Background:white;
+
+}
+
+.btn2{
+
+    Border:2px solid white;
+    Color:white;
+
+}
+
+.btn2:hover{
+
+    Background:white;
+    Color:#111;
+
+}
+
+/* ===========================
+   GENERAL SECTION
+=========================== */
+
+Section{
+
+    Padding:90px 10%;
+
+}
+
+Section h2{
+
+    Text-align:center;
+    Font-size:40px;
+    Margin-bottom:45px;
+    Color:#111;
+
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about-container{
+
+    Display:flex;
+    Align-items:center;
+    Justify-content:space-between;
+    Gap:50px;
+
+}
+
+.about-text{
+
+    Flex:1;
+
+}
+
+.about-text p{
+
+    Font-size:18px;
+    Text-align:justify;
+
+}
+
+.about-image{
+
+    Flex:1;
+
+}
+
+.about-image img{
+
+    Width:100%;
+    Border-radius:12px;
+    Box-shadow:0 8px 25px rgba(0,0,0,.2);
+
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.cards{
+
+    Display:flex;
+    Justify-content:center;
+    Flex-wrap:wrap;
+    Gap:30px;
+
+}
+
+.card{
+
+    Width:300px;
+    Background:white;
+    Padding:30px;
+    Border-radius:12px;
+    Box-shadow:0 8px 20px rgba(0,0,0,.12);
+    Transition:.4s;
+    Text-align:center;
+
+}
+
+.card:hover{
+
+    Transform:translateY(-10px);
+
+}
+
+.card h3{
+
+    Margin-bottom:15px;
+    Color:#111;
+
+}
+
+.card p{
+
+    Color:#666;
+
+}
+
+/* ===========================
+   WHY SECTION
+=========================== */
+
+.why{
+
+    Background:#fff;
+
+}
+
+/* ===========================
+   SERVICES
+=========================== */
+
+#services{
+
+    Background:#f3f3f3;
+
+}
+/* ===========================
+   STATISTICS
+=========================== */
+
+.stats{
+    Background:#111;
+    Color:white;
+    Display:flex;
+    Justify-content:space-around;
+    Flex-wrap:wrap;
+    Text-align:center;
+    Padding:70px 10%;
+}
+
+.stat{
+    Margin:20px;
+}
+
+.stat h2{
+    Color:#FFD700;
+    Font-size:50px;
+    Margin-bottom:10px;
+}
+
+.stat p{
+    Font-size:18px;
+}
+
+/* ===========================
+   GALLERY
+=========================== */
+
+#gallery{
+    Background:#fff;
+}
+
+#gallery h3{
+    Text-align:center;
+    Margin:40px 0 20px;
+    Color:#111;
+    Font-size:28px;
+}
+
+.gallery{
+    Display:flex;
+    Justify-content:center;
+    Flex-wrap:wrap;
+    Gap:20px;
+    Margin-bottom:40px;
+}
+
+.gallery img{
+    Width:320px;
+    Height:220px;
+    Object-fit:cover;
+    Border-radius:12px;
+    Box-shadow:0 8px 20px rgba(0,0,0,.15);
+    Transition:transform .4s ease, box-shadow .4s ease;
+}
+
+.gallery img:hover{
+    Transform:scale(1.08);
+    Box-shadow:0 12px 25px rgba(0,0,0,.25);
+}
+
+/* ===========================
+   TESTIMONIALS
+=========================== */
+
+.testimonials{
+    Background:#f3f3f3;
+}
+
+.testimonials .card{
+    Font-style:italic;
+}
+
+.testimonials h4{
+    Margin-top:20px;
+    Color:#FFD700;
+    Font-style:normal;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+#contact{
+    Background:#111;
+    Color:white;
+    Text-align:center;
+}
+
+.contact-box{
+    Max-width:600px;
+    Margin:auto;
+}
+
+.contact-box p{
+    Margin:18px 0;
+    Font-size:18px;
+}
+
+.contact-box .btn{
+    Display:inline-block;
+    Margin-top:25px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+Footer{
+    Background:#000;
+    Color:#aaa;
+    Text-align:center;
+    Padding:25px;
+}
+
+Footer p{
+    Margin:8px 0;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media(max-width:992px){
+
+    Nav{
+        Flex-direction:column;
+        Padding:20px;
+    }
+
+    Nav ul{
+        Margin-top:15px;
+        Flex-wrap:wrap;
+        Justify-content:center;
+    }
+
+    Nav ul li{
+        Margin:10px 15px;
+    }
+
+    .overlay h1{
+        Font-size:45px;
+    }
+
+    .overlay p{
+        Width:90%;
+        Font-size:18px;
+    }
+
+    .about-container{
+        Flex-direction:column;
+    }
+
+    .buttons{
+        Flex-direction:column;
+    }
+
+    .gallery img{
+        Width:90%;
+        Max-width:400px;
+        Height:250px;
+    }
+
+    .stats{
+        Flex-direction:column;
+    }
+}
+
+@media(max-width:600px){
+
+    .logo{
+        Font-size:22px;
+    }
+
+    Section h2{
+        Font-size:30px;
+    }
+
+    .overlay h1{
+        Font-size:34px;
+    }
+
+    .overlay p{
+        Font-size:16px;
+    }
+
+    .btn,
+    .btn2{
+        Width:220px;
+        Text-align:center;
+    }
+
+    .card{
+        Width:100%;
+    }
+
+    .gallery img{
+        Width:100%;
+        Height:220px;
+    }
+
+    .stat h2{
+        Font-size:40px;
+    }
+}
+
